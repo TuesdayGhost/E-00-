@@ -1,0 +1,180 @@
+[
+  {
+    "n": 2,
+    "shift": 1,
+    "states": 16,
+    "cycles": 2,
+    "all_sites": 2,
+    "equal_visits": 2,
+    "longest": 8,
+    "max_absence": 3,
+    "witness": {
+      "initial": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "site": 0,
+      "start": 3,
+      "end": 7,
+      "visits": [
+        4,
+        4
+      ]
+    }
+  },
+  {
+    "n": 3,
+    "shift": 1,
+    "states": 243,
+    "cycles": 11,
+    "all_sites": 11,
+    "equal_visits": 11,
+    "longest": 66,
+    "max_absence": 8,
+    "witness": {
+      "initial": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "site": 2,
+      "start": 12,
+      "end": 21,
+      "visits": [
+        22,
+        22,
+        22
+      ]
+    }
+  },
+  {
+    "n": 4,
+    "shift": 1,
+    "states": 4096,
+    "cycles": 60,
+    "all_sites": 60,
+    "equal_visits": 60,
+    "longest": 136,
+    "max_absence": 14,
+    "witness": {
+      "initial": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "site": 2,
+      "start": 12,
+      "end": 27,
+      "visits": [
+        14,
+        14,
+        14,
+        14
+      ]
+    }
+  },
+  {
+    "n": 5,
+    "shift": 1,
+    "states": 78125,
+    "cycles": 345,
+    "all_sites": 345,
+    "equal_visits": 345,
+    "longest": 2320,
+    "max_absence": 20,
+    "witness": {
+      "initial": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "site": 2,
+      "start": 12,
+      "end": 33,
+      "visits": [
+        34,
+        34,
+        34,
+        34,
+        34
+      ]
+    }
+  },
+  {
+    "n": 6,
+    "shift": 0,
+    "states": 1679616,
+    "cycles": 294516,
+    "all_sites": 6300,
+    "equal_visits": 360,
+    "longest": 20,
+    "max_absence": null,
+    "witness": null
+  },
+  {
+    "n": 6,
+    "shift": 1,
+    "states": 1679616,
+    "cycles": 1740,
+    "all_sites": 1740,
+    "equal_visits": 1740,
+    "longest": 25656,
+    "max_absence": 30,
+    "witness": {
+      "initial": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "site": 1,
+      "start": 342,
+      "end": 373,
+      "visits": [
+        254,
+        254,
+        254,
+        254,
+        254,
+        254
+      ]
+    }
+  },
+  {
+    "n": 6,
+    "shift": 2,
+    "states": 1679616,
+    "cycles": 16416,
+    "all_sites": 11664,
+    "equal_visits": 2178,
+    "longest": 3540,
+    "max_absence": null,
+    "witness": null
+  },
+  {
+    "n": 6,
+    "shift": 3,
+    "states": 1679616,
+    "cycles": 34584,
+    "all_sites": 14712,
+    "equal_visits": 168,
+    "longest": 364,
+    "max_absence": null,
+    "witness": null
+  }
+]
